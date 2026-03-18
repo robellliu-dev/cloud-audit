@@ -398,3 +398,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a new check.
 ## License
 
 [MIT](LICENSE) - Mariusz Gebala / [HAIT](https://haitmg.pl)
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-18
